@@ -41,6 +41,9 @@ if __name__ == "__main__":
         ("online/check", []),
         ("finqa_holdout/check", check),
         ("page_retrieval/check", check),
+        ("verify_claims", []),
+        ("delta_comparison/check", ["--data", str(BASE)]),
+        ("gigatoken_comparison/check", []),
     ]
     groups = [seq]
     if args.assets:
@@ -66,6 +69,8 @@ if __name__ == "__main__":
             ]
         )
         groups[-1].append(("perturbation/curve", [root, "--check"]))
+        for script in ("gigatoken_comparison/compare", "delta_comparison/delta"):
+            groups.append([(script, opt + ["--workers", "1"])])
     with concurrent.futures.ThreadPoolExecutor(args.parallel) as pool:
         list(pool.map(group, groups))
     print("All requested checks passed.")
