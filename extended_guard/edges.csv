@@ -1,0 +1,10 @@
+source,target,region,checks,empty_tail,prefix_errors,vector_errors,bang_lf_full,bang_lf_split
+qwen,gpt,G2_minus_G1,45552,3504,0,0,0 198,0 198
+qwen,gpt,vetoed_punctuation_line,6656,512,0,0,0 198,0 198
+qwen,gpt,G1,6448,496,0,0,0 198,0 198
+gpt,qwen,G2_minus_G1,45552,3504,0,0,4894,0 198
+gpt,qwen,vetoed_punctuation_line,6656,512,3185,3185,4894,0 198
+gpt,qwen,G1,6448,496,0,0,4894,0 198
+gpt,tulu,G2_minus_G1,45552,3504,0,0,4999,0 198
+gpt,tulu,vetoed_punctuation_line,6656,512,3199,3199,4999,0 198
+gpt,tulu,G1,6448,496,0,0,4999,0 198

@@ -1,0 +1,6 @@
+metric,estimate,lo,hi
+per_id_top1_pct,20.24727,18.914178,21.515735
+aligned_top1_pct,19.107258,17.854849,20.359666
+difference_pp,1.140013,0.802826,1.493256
+per_id_overlap_pct,78.736352,77.896516,79.572937
+aligned_overlap_pct,79.754335,78.924093,80.560453

@@ -1,0 +1,4 @@
+level,query_groups,gallery_groups,common_groups,exposed_queries,exposed_gallery_records,ref_first_in_group,ref_ten_include_group,exposed_cases,aligned_changes_exposed,unexposed_cases,aligned_changes_unexposed
+page,164,356,142,172,291,1032,1032,1032,137,198,85
+report,135,262,121,183,422,1032,1032,1098,158,132,64
+issuer,70,95,65,194,689,1078,1084,1164,183,66,39

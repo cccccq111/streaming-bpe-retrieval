@@ -1,0 +1,15 @@
+source,group,records,extra_visible,extra_hidden,four_visible,four_hidden
+qwen,wiki,2048,0,0,0,0
+qwen,all,5414,113,123928,0,0
+qwen,gsm8k,1024,0,3173,0,0
+qwen,finqa,1024,0,26744,0,0
+qwen,code,768,110,90312,0,0
+qwen,multi,320,3,3147,0,0
+qwen,stress,230,0,552,0,0
+tulu,wiki,2048,0,0,0,0
+tulu,all,5414,113,123928,0,0
+tulu,gsm8k,1024,0,3173,0,0
+tulu,finqa,1024,0,26744,0,0
+tulu,code,768,110,90312,0,0
+tulu,multi,320,3,3147,0,0
+tulu,stress,230,0,552,0,0

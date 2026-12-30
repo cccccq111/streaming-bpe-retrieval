@@ -1,0 +1,17 @@
+source,target,candidate_cells,restart_cells,internal_cells,restart_internal_cells,invariant_restart_cells
+gpt,gpt,564,564,0,0,564
+gpt,qwen,564,500,0,0,500
+gpt,tulu,564,500,0,0,500
+gpt,common,564,500,0,0,500
+qwen,gpt,564,564,60,60,504
+qwen,qwen,564,500,60,0,500
+qwen,tulu,564,500,60,0,500
+qwen,common,564,500,60,0,500
+tulu,gpt,564,564,60,60,504
+tulu,qwen,564,500,60,0,500
+tulu,tulu,564,500,60,0,500
+tulu,common,564,500,60,0,500
+all,gpt,564,564,60,60,504
+all,qwen,564,500,60,0,500
+all,tulu,564,500,60,0,500
+all,common,564,500,60,0,500

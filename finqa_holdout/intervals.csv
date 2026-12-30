@@ -1,0 +1,8 @@
+aligned_metric,issuer_groups,estimate,lo,hi
+original_pct,70,18.04878,14.259926,22.538157
+mask_page_pct,70,36.747967,32.638798,40.842586
+holdout_report_pct,70,37.642276,33.007927,41.767336
+holdout_issuer_pct,70,37.642276,32.901441,41.94906
+mask_page_minus_original_pp,70,18.699187,14.358677,22.824347
+holdout_report_minus_original_pp,70,19.593496,13.371572,25.035535
+holdout_issuer_minus_original_pp,70,19.593496,12.690331,25.523412

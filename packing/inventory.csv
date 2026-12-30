@@ -1,0 +1,4 @@
+source,ids,singleton_bytes,u_ids,multiple_u_ids,non_extra_u_ids,shape_failures,distinct_extra_pairs,two_byte_extra_ids,small_tests,small_masks
+gpt,50257,256,0,0,0,0,0,0,5,5
+qwen,151665,256,1915,0,0,0,60,31,5,19
+tulu,128257,256,1928,0,0,0,60,31,5,19

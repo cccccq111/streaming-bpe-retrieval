@@ -1,0 +1,4 @@
+target,literals,whitespace_literals,normalized_literals,normalizer,scanned_nonascii_scalars,ascii_separator_noninitial_leaf,ascii_separator_initial_nfc_composite,any_ascii_noninitial_leaf
+gpt,1,0,1,identity,,,,
+qwen,22,0,0,NFC,1111936,0,0,0
+tulu,257,0,0,identity,,,,

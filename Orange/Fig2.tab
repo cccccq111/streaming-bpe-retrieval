@@ -1,0 +1,27 @@
+measure	group	rule	documents	mean	lo	hi
+d	d	d	c	c	c	c
+						
+early_doc_mean_pct	wiki	G0	2048	82.302961	81.035644	83.533039
+early_doc_mean_pct	wiki	G2	2048	97.796223	97.646744	97.941335
+early_doc_mean_pct	gsm8k	G0	1024	95.148947	94.930359	95.357793
+early_doc_mean_pct	gsm8k	G2	1024	99.297196	99.276269	99.317328
+early_doc_mean_pct	finqa	G0	1024	99.686156	99.669262	99.701728
+early_doc_mean_pct	finqa	G2	1024	99.775666	99.764592	99.785775
+early_doc_mean_pct	code	G0	768	96.203073	95.556671	96.770625
+early_doc_mean_pct	code	G2	768	98.665919	98.208126	99.054706
+early_doc_mean_pct	multi	G0	320	65.398321	60.815527	69.96367
+early_doc_mean_pct	multi	G2	320	96.715121	96.367704	97.031717
+early_doc_mean_pct	stress	G0	230	19.033089	14.224514	24.181748
+early_doc_mean_pct	stress	G2	230	37.625186	31.693039	43.529374
+singleton_doc_mean_pct	wiki	G0	2048	45.633395	44.613959	46.626533
+singleton_doc_mean_pct	wiki	G2	2048	80.206839	79.540649	80.868473
+singleton_doc_mean_pct	gsm8k	G0	1024	45.326924	44.704721	45.938798
+singleton_doc_mean_pct	gsm8k	G2	1024	60.848587	60.315726	61.377352
+singleton_doc_mean_pct	finqa	G0	1024	57.815904	57.319561	58.300454
+singleton_doc_mean_pct	finqa	G2	1024	77.713899	77.280781	78.114431
+singleton_doc_mean_pct	code	G0	768	12.31379	11.704337	12.949106
+singleton_doc_mean_pct	code	G2	768	21.673099	20.841459	22.520599
+singleton_doc_mean_pct	multi	G0	320	4.788594	3.876122	5.69962
+singleton_doc_mean_pct	multi	G2	320	7.695366	6.565984	8.851055
+singleton_doc_mean_pct	stress	G0	230	9.361702	5.958043	13.081579
+singleton_doc_mean_pct	stress	G2	230	9.915454	6.523873	13.597853

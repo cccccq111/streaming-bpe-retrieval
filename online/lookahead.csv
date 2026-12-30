@@ -1,0 +1,7 @@
+source,segmentation,immediate,delayed,cuts,early_bytes,source_bytes
+gpt,native,41663,0,41663,522710,547553
+gpt,expanded,0,41663,41663,522710,547553
+qwen,native,41663,0,41663,522710,547550
+qwen,expanded,0,41663,41663,522710,547550
+tulu,native,41663,0,41663,522710,547553
+tulu,expanded,0,41663,41663,522710,547553

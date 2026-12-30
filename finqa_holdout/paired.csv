@@ -1,0 +1,5 @@
+left,right,cases,changed_native_first,agree_both,disagree_right_only,disagree_left_only,disagree_both
+original,mask_page,1230,1032,708,300,70,152
+original,holdout_report,1230,1142,670,338,97,125
+original,holdout_issuer,1230,1222,649,359,118,104
+holdout_report,holdout_issuer,1230,858,571,196,196,267
